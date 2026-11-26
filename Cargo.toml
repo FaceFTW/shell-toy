@@ -28,7 +28,7 @@ quote = "1"
 cfg-if = "1"
 toml = "1"
 serde = { version = "1", features = ["derive"] }
-zip = { version = "8", features = [
+zip = { version = "9", features = [
 	"deflate",
 	"deflate64",
 	"lzma",
